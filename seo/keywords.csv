@@ -1,0 +1,126 @@
+query,locale,intent,stage,volume,difficulty,data_source,serp_notes,ai_cited,owner_url,priority
+impermeabilização,pt-BR,transactional,consideration,6600,,dfs-google-ads (RS 20104),BR 110000; BC 210; CPC RS 0.3,,,low
+construtora porto alegre,pt-BR,commercial,conversion,1300,high,dfs-google-ads (RS 20104),BR 1600; BC None; CPC RS 1.42; SERP verificada 2026-12-17,,,low
+acesso por corda,pt-BR,transactional,consideration,480,,dfs-labs (BR 2076),BR 480; BC None; CPC RS None,,,low
+autovistoria predial,pt-BR,navigational,consideration,390,,dfs-labs (BR 2076),BR 390; BC None; CPC RS None,,,low
+construtora canoas,pt-BR,commercial,conversion,390,medium,dfs-google-ads (RS 20104),BR 390; BC None; CPC RS 0.61; SERP verificada 2026-12-17,,/,medium
+reforma predial porto alegre,pt-BR,commercial,conversion,260,medium,dfs-google-ads (RS 20104),BR 260; BC None; CPC RS 3.74; SERP verificada 2026-12-17,,/reforma-predial-porto-alegre-rs,high
+obra industrial,pt-BR,informational,consideration,260,,dfs-labs (BR 2076),BR 260; BC None; CPC RS None,,,low
+manutenção predial,pt-BR,commercial,consideration,210,,dfs-google-ads (RS 20104),BR 3600; BC 10; CPC RS 1.38,,/servicos/manutencao-condominios,medium
+impermeabilização de laje,pt-BR,transactional,consideration,170,,dfs-google-ads (RS 20104),BR 2900; BC 10; CPC RS 3.5,,/servicos/impermeabilizacao,medium
+construtora balneário camboriú,pt-BR,commercial,conversion,140,,dfs-labs (BR 2076),BR 140; BC 40; CPC RS None,,,low
+pintura predial,pt-BR,commercial,consideration,110,,dfs-google-ads (RS 20104),BR 1300; BC 10; CPC RS 1.43,,/servicos/pintura-predial,high
+impermeabilização porto alegre,pt-BR,commercial,conversion,110,medium,dfs-google-ads (RS 20104),BR 110; BC None; CPC RS 4.51; SERP verificada 2026-12-17,,/impermeabilizacao-predial-porto-alegre-rs,high
+manutenção predial porto alegre,pt-BR,commercial,conversion,110,medium,dfs-google-ads (RS 20104),BR 140; BC None; CPC RS None; SERP verificada 2026-12-17,,/manutencao-predial-porto-alegre-rs,high
+alpinismo industrial,pt-BR,navigational,consideration,90,,dfs-google-ads (RS 20104),BR 880; BC 10; CPC RS 4.44,,/servicos/alpinismo-industrial,medium
+impermeabilização de reservatório,pt-BR,commercial,consideration,90,,dfs-labs (BR 2076),BR 90; BC None; CPC RS None,,,low
+tratamento de concreto,pt-BR,commercial,consideration,90,,dfs-labs (BR 2076),BR 90; BC None; CPC RS None,,,low
+limpeza de fachada,pt-BR,commercial,consideration,70,,dfs-google-ads (RS 20104),BR 880; BC 10; CPC RS 1.48,,/servicos/reformas-prediais-fachadas,medium
+empresa de impermeabilização,pt-BR,commercial,conversion,70,,dfs-google-ads (RS 20104),BR 1000; BC 10; CPC RS 5.35,,/servicos/impermeabilizacao,medium
+empresa de impermeabilização porto alegre,pt-BR,commercial,conversion,70,,dfs-google-ads (RS 20104),BR 70; BC None; CPC RS 6.3,,/impermeabilizacao-predial-porto-alegre-rs,high
+plano de manutenção predial,pt-BR,commercial,consideration,70,,dfs-labs (BR 2076),BR 70; BC None; CPC RS None,,/servicos/manutencao-condominios,medium
+nbr 5674,pt-BR,informational,consideration,70,,dfs-google-ads (RS 20104),BR 1000; BC None; CPC RS 0.01,,/blog/nbr-5674-manutencao-predial,medium
+reforma de loja,pt-BR,commercial,consideration,70,,dfs-labs (BR 2076),BR 70; BC None; CPC RS None,,,low
+pintura predial porto alegre,pt-BR,commercial,conversion,50,low,dfs-google-ads (RS 20104),BR 70; BC None; CPC RS 2.34; SERP verificada 2026-12-17,,/pintura-predial-porto-alegre-rs,high
+reforma predial,pt-BR,commercial,consideration,40,,dfs-google-ads (RS 20104),BR 320; BC 10; CPC RS 2.75,,/servicos/reformas-prediais-fachadas,high
+reforma de fachada,pt-BR,commercial,consideration,30,,dfs-google-ads (RS 20104),BR 320; BC 10; CPC RS None,,/servicos/reformas-prediais-fachadas,high
+inspeção predial,pt-BR,commercial,consideration,30,,dfs-google-ads (RS 20104),BR 590; BC 10; CPC RS 1.33,,,low
+reforço estrutural,pt-BR,transactional,consideration,30,,dfs-google-ads (RS 20104),BR 590; BC None; CPC RS 6.55,,,low
+pintura de fachada,pt-BR,commercial,consideration,20,,dfs-google-ads (RS 20104),BR 720; BC 10; CPC RS 1.03,,/servicos/pintura-predial,medium
+empresa de pintura predial,pt-BR,commercial,conversion,20,low,dfs-google-ads (RS 20104),BR 480; BC 10; CPC RS None; SERP verificada 2026-12-17,,/servicos/pintura-predial,medium
+alpinismo predial,pt-BR,navigational,consideration,20,medium,dfs-google-ads (RS 20104),BR 170; BC 10; CPC RS None; SERP verificada 2026-12-17,,/servicos/alpinismo-predial,high
+impermeabilização de laje porto alegre,pt-BR,commercial,conversion,20,,dfs-google-ads (RS 20104),BR 20; BC None; CPC RS 1.38,,/impermeabilizacao-predial-porto-alegre-rs,medium
+empresa de manutenção predial,pt-BR,commercial,conversion,20,,dfs-google-ads (RS 20104),BR 480; BC 10; CPC RS 2.2,,/servicos/manutencao-condominios,medium
+laudo de inspeção predial,pt-BR,informational,consideration,20,,dfs-google-ads (RS 20104),BR 260; BC 10; CPC RS 0.95,,,low
+pintura de prédio,pt-BR,informational,consideration,10,,dfs-google-ads (RS 20104),BR 210; BC 10; CPC RS None,,/servicos/pintura-predial,medium
+pintura de condomínio,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 30; BC 0; CPC RS None,,/servicos/pintura-predial,medium
+pintura predial preço,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,,low
+pintura predial canoas,pt-BR,commercial,conversion,10,low,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS 1.96; SERP verificada 2026-12-17,,/pintura-predial-canoas-rs,medium
+pintura de fachada porto alegre,pt-BR,navigational,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,/pintura-predial-porto-alegre-rs,medium
+pintura predial rs,pt-BR,,consideration,10,,dfs-google-ads (RS 20104),BR None; BC None; CPC RS 2.21,,,low
+empresa de pintura de prédio,pt-BR,commercial,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,/servicos/pintura-predial,medium
+reforma de fachada de prédio,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 10; BC 0; CPC RS None,,/servicos/reformas-prediais-fachadas,medium
+recuperação de fachada,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 90; BC 10; CPC RS 5.01,,/servicos/reformas-prediais-fachadas,medium
+restauração de fachada,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 110; BC None; CPC RS None,,/servicos/reformas-prediais-fachadas,medium
+retrofit de fachada,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 210; BC 10; CPC RS None,,/servicos/reformas-prediais-fachadas,medium
+empresa de reforma de fachada,pt-BR,commercial,conversion,10,,dfs-google-ads (RS 20104),BR 30; BC None; CPC RS None,,/servicos/reformas-prediais-fachadas,medium
+lavagem de fachada,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 140; BC 10; CPC RS 8.69,,/servicos/reformas-prediais-fachadas,medium
+limpeza de fachada porto alegre,pt-BR,commercial,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS 1.69,,,low
+alpinismo predial porto alegre,pt-BR,navigational,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,,low
+alpinismo industrial porto alegre,pt-BR,navigational,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS 5.36,,/servicos/alpinismo-industrial,medium
+empresa de alpinismo industrial,pt-BR,navigational,conversion,10,,dfs-google-ads (RS 20104),BR 70; BC None; CPC RS 0.7,,/servicos/alpinismo-industrial,medium
+impermeabilização de cobertura,pt-BR,transactional,consideration,10,,dfs-google-ads (RS 20104),BR 50; BC None; CPC RS 0.78,,/servicos/impermeabilizacao,medium
+impermeabilização de prédio,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 20; BC 10; CPC RS None,,/servicos/impermeabilizacao,medium
+impermeabilização de subsolo,pt-BR,transactional,consideration,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,,low
+impermeabilização de garagem,pt-BR,transactional,consideration,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,,low
+impermeabilização canoas,pt-BR,transactional,conversion,10,,dfs-google-ads (RS 20104),BR 20; BC None; CPC RS 13.35,,,low
+infiltração em prédio,pt-BR,,consideration,10,,dfs-google-ads (RS 20104),BR None; BC None; CPC RS None,,,low
+empresa de manutenção predial porto alegre,pt-BR,commercial,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS 1.65,,/manutencao-predial-porto-alegre-rs,medium
+manutenção de condomínio,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 50; BC 10; CPC RS None,,/servicos/manutencao-condominios,medium
+manutenção predial preventiva,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 30; BC None; CPC RS None,,/servicos/manutencao-condominios,medium
+nbr 5674 manutenção predial,pt-BR,informational,consideration,10,,dfs-labs (BR 2076),BR 10; BC None; CPC RS None,,,low
+inspeção predial porto alegre,pt-BR,navigational,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,,low
+reforma de prédio,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 20; BC 0; CPC RS None,,,low
+reforma de condomínio,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 20; BC None; CPC RS 3.89,,,low
+empresa de reforma predial,pt-BR,commercial,conversion,10,,dfs-google-ads (RS 20104),BR 50; BC None; CPC RS 1.56,,/servicos/reformas-prediais-fachadas,medium
+reforma de galpão,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 70; BC None; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
+construção de galpão industrial,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 40; BC None; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
+reforma industrial,pt-BR,informational,consideration,10,,dfs-google-ads (RS 20104),BR 140; BC None; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
+reforma corporativa,pt-BR,informational,consideration,10,,dfs-google-ads (RS 20104),BR 50; BC None; CPC RS None,,/servicos/reformas-corporativas,medium
+retrofit predial,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 40; BC 10; CPC RS None,,/servicos/reformas-prediais-fachadas,medium
+pintura de piso de garagem,pt-BR,transactional,consideration,10,,dfs-google-ads (RS 20104),BR 30; BC None; CPC RS None,,,low
+pintura epóxi piso industrial,pt-BR,transactional,consideration,10,,dfs-google-ads (RS 20104),BR 30; BC None; CPC RS 1.98,,,low
+piso industrial porto alegre,pt-BR,commercial,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,,low
+recuperação estrutural,pt-BR,informational,consideration,10,,dfs-google-ads (RS 20104),BR 260; BC 10; CPC RS None,,,low
+recuperação estrutural de concreto,pt-BR,commercial,consideration,10,,dfs-labs (BR 2076),BR 10; BC None; CPC RS None,,,low
+pintura predial poa,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/pintura-predial-porto-alegre-rs,low
+pintura de prédio porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/pintura-predial-porto-alegre-rs,low
+pintura predial balneário camboriú,pt-BR,,conversion,,low,dfs-labs (BR 2076),BR None; BC None; CPC RS None; SERP verificada 2026-12-17,,/pintura-predial-balneario-camboriu-sc,low
+pintura de prédio balneário camboriú,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/pintura-predial-balneario-camboriu-sc,low
+pintura predial sc,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+empresa de pintura predial porto alegre,pt-BR,commercial,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/pintura-predial-porto-alegre-rs,low
+empresa de pintura predial balneário camboriú,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/pintura-predial-balneario-camboriu-sc,low
+quanto custa pintar um prédio,pt-BR,informational,consideration,,medium,dfs-labs (BR 2076),BR None; BC None; CPC RS None; SERP verificada 2026-12-17,,/blog/quanto-custa-pintar-um-predio-porto-alegre,low
+quanto custa pintura predial,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/blog/quanto-custa-pintar-um-predio-porto-alegre,low
+custo pintura predial por m2,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+valor pintura predial m2,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+preço pintura de fachada de prédio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+pintura predial com alpinismo,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/servicos/alpinismo-predial,low
+pintura predial elastomérica,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/servicos/pintura-predial,low
+reforma de fachada porto alegre,pt-BR,,conversion,,medium,dfs-labs (BR 2076),BR None; BC None; CPC RS None; SERP verificada 2026-12-17,,/reforma-predial-porto-alegre-rs,low
+reforma de fachada balneário camboriú,pt-BR,,conversion,,low,dfs-labs (BR 2076),BR None; BC None; CPC RS None; SERP verificada 2026-12-17,,/pintura-predial-balneario-camboriu-sc,low
+recuperação de fachada porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/reforma-predial-porto-alegre-rs,low
+retrofit de fachada porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/reforma-predial-porto-alegre-rs,low
+fachada com pastilha caindo,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+troca de pastilhas de fachada,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/servicos/reformas-prediais-fachadas,low
+revestimento de fachada de prédio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+fissuras na fachada,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+reboco caindo fachada,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+empresa de fachada porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+custo reforma de fachada de prédio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+quanto custa reformar fachada de prédio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+lavagem de fachada porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+lavagem de fachada balneário camboriú,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/pintura-predial-balneario-camboriu-sc,low
+alpinismo predial balneário camboriú,pt-BR,,conversion,,low,dfs-labs (BR 2076),BR None; BC None; CPC RS None; SERP verificada 2026-12-17,,/pintura-predial-balneario-camboriu-sc,low
+empresa de alpinismo predial,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/servicos/alpinismo-predial,low
+alpinismo predial preço,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+impermeabilização de condomínio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/servicos/impermeabilizacao,low
+impermeabilização balneário camboriú,pt-BR,,conversion,,medium,dfs-labs (BR 2076),BR None; BC 10; CPC RS None; SERP verificada 2026-12-17,,,low
+impermeabilização de piscina de condomínio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+infiltração na garagem do prédio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+manutenção predial canoas,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/manutencao-predial-canoas-rs,low
+manutenção predial balneário camboriú,pt-BR,,conversion,,low,dfs-labs (BR 2076),BR None; BC None; CPC RS None; SERP verificada 2026-12-17,,,low
+manutenção de condomínios porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/manutencao-predial-porto-alegre-rs,low
+laudo técnico de fachada,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+laudo de fachada porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+construtora reformas porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+reforma de galpão industrial,pt-BR,commercial,consideration,0,medium,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None; SERP verificada 2026-12-17,,/servicos/reformas-construcoes-industriais,low
+construção de galpão porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+reforma corporativa porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/servicos/reformas-corporativas,low
+reforma de escritório porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+reforma comercial porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+retrofit de prédio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+reforma de áreas comuns condomínio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+reforma de salão de festas condomínio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+pintura de garagem condomínio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+recuperação estrutural porto alegre,pt-BR,commercial,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
