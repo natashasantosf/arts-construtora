@@ -4,34 +4,47 @@ construtora porto alegre,pt-BR,commercial,conversion,1300,high,dfs-google-ads (R
 acesso por corda,pt-BR,transactional,consideration,480,,dfs-labs (BR 2076),BR 480; BC None; CPC RS None,,,low
 autovistoria predial,pt-BR,navigational,consideration,390,,dfs-labs (BR 2076),BR 390; BC None; CPC RS None,,,low
 construtora canoas,pt-BR,commercial,conversion,390,medium,dfs-google-ads (RS 20104),BR 390; BC None; CPC RS 0.61; SERP verificada 2026-12-17,,/,medium
+construtora gravataí,pt-BR,,consideration,320,high,dfs-google-ads (RS 20104),segmento empresa; CPC RS 0.63; descartar: construtoras residenciais (SERP 2026-12-18); SERP verificada,,,low
+construtora novo hamburgo,pt-BR,,consideration,320,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 1.03; provável intenção residencial,,,low
 reforma predial porto alegre,pt-BR,commercial,conversion,260,medium,dfs-google-ads (RS 20104),BR 260; BC None; CPC RS 3.74; SERP verificada 2026-12-17,,/reforma-predial-porto-alegre-rs,high
 obra industrial,pt-BR,informational,consideration,260,,dfs-labs (BR 2076),BR 260; BC None; CPC RS None,,,low
+manutenção industrial,pt-BR,,consideration,260,high,dfs-google-ads (RS 20104),"segmento empresa; CPC RS 0.92; descartar: manutenção de máquinas, cursos e vagas (SERP 2026-12-18); SERP verificada",,,low
+construtora são leopoldo,pt-BR,,consideration,260,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 1.17; provável intenção residencial,,,low
 manutenção predial,pt-BR,commercial,consideration,210,,dfs-google-ads (RS 20104),BR 3600; BC 10; CPC RS 1.38,,/servicos/manutencao-condominios,medium
 impermeabilização de laje,pt-BR,transactional,consideration,170,,dfs-google-ads (RS 20104),BR 2900; BC 10; CPC RS 3.5,,/servicos/impermeabilizacao,medium
 construtora balneário camboriú,pt-BR,commercial,conversion,140,,dfs-labs (BR 2076),BR 140; BC 40; CPC RS None,,,low
+construtora cachoeirinha,pt-BR,,consideration,140,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 0.64; provável intenção residencial,,,low
 pintura predial,pt-BR,commercial,consideration,110,,dfs-google-ads (RS 20104),BR 1300; BC 10; CPC RS 1.43,,/servicos/pintura-predial,high
 impermeabilização porto alegre,pt-BR,commercial,conversion,110,medium,dfs-google-ads (RS 20104),BR 110; BC None; CPC RS 4.51; SERP verificada 2026-12-17,,/impermeabilizacao-predial-porto-alegre-rs,high
 manutenção predial porto alegre,pt-BR,commercial,conversion,110,medium,dfs-google-ads (RS 20104),BR 140; BC None; CPC RS None; SERP verificada 2026-12-17,,/manutencao-predial-porto-alegre-rs,high
+piso industrial,pt-BR,,consideration,110,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 1.79; só se a Art's executar piso,,,low
 alpinismo industrial,pt-BR,navigational,consideration,90,,dfs-google-ads (RS 20104),BR 880; BC 10; CPC RS 4.44,,/servicos/alpinismo-industrial,medium
 impermeabilização de reservatório,pt-BR,commercial,consideration,90,,dfs-labs (BR 2076),BR 90; BC None; CPC RS None,,,low
 tratamento de concreto,pt-BR,commercial,consideration,90,,dfs-labs (BR 2076),BR 90; BC None; CPC RS None,,,low
+pintura industrial,pt-BR,,consideration,90,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 1.51; provável pintura de máquinas e estruturas,,,low
+cobertura metálica,pt-BR,,consideration,90,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 0.72; provável compra de produto,,,low
 limpeza de fachada,pt-BR,commercial,consideration,70,,dfs-google-ads (RS 20104),BR 880; BC 10; CPC RS 1.48,,/servicos/reformas-prediais-fachadas,medium
 empresa de impermeabilização,pt-BR,commercial,conversion,70,,dfs-google-ads (RS 20104),BR 1000; BC 10; CPC RS 5.35,,/servicos/impermeabilizacao,medium
 empresa de impermeabilização porto alegre,pt-BR,commercial,conversion,70,,dfs-google-ads (RS 20104),BR 70; BC None; CPC RS 6.3,,/impermeabilizacao-predial-porto-alegre-rs,high
 plano de manutenção predial,pt-BR,commercial,consideration,70,,dfs-labs (BR 2076),BR 70; BC None; CPC RS None,,/servicos/manutencao-condominios,medium
 nbr 5674,pt-BR,informational,consideration,70,,dfs-google-ads (RS 20104),BR 1000; BC None; CPC RS 0.01,,/blog/nbr-5674-manutencao-predial,medium
-reforma de loja,pt-BR,commercial,consideration,70,,dfs-labs (BR 2076),BR 70; BC None; CPC RS None,,,low
+reforma de loja,pt-BR,commercial,consideration,70,,dfs-labs (BR 2076),BR 70; BC None; CPC RS None,,/servicos/reformas-corporativas,low
+pavilhão industrial,pt-BR,,consideration,70,medium,dfs-google-ads (RS 20104),"segmento empresa; CPC RS 0.73; mista: aluguel, venda e construção (SERP 2026-12-18); SERP verificada",,,low
 pintura predial porto alegre,pt-BR,commercial,conversion,50,low,dfs-google-ads (RS 20104),BR 70; BC None; CPC RS 2.34; SERP verificada 2026-12-17,,/pintura-predial-porto-alegre-rs,high
 reforma predial,pt-BR,commercial,consideration,40,,dfs-google-ads (RS 20104),BR 320; BC 10; CPC RS 2.75,,/servicos/reformas-prediais-fachadas,high
+empresa de manutenção industrial,pt-BR,,consideration,40,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 2.43; provável manutenção de máquinas,,,low
 reforma de fachada,pt-BR,commercial,consideration,30,,dfs-google-ads (RS 20104),BR 320; BC 10; CPC RS None,,/servicos/reformas-prediais-fachadas,high
 inspeção predial,pt-BR,commercial,consideration,30,,dfs-google-ads (RS 20104),BR 590; BC 10; CPC RS 1.33,,,low
 reforço estrutural,pt-BR,transactional,consideration,30,,dfs-google-ads (RS 20104),BR 590; BC None; CPC RS 6.55,,,low
+pavilhão porto alegre,pt-BR,,consideration,30,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 0.67,,,low
 pintura de fachada,pt-BR,commercial,consideration,20,,dfs-google-ads (RS 20104),BR 720; BC 10; CPC RS 1.03,,/servicos/pintura-predial,medium
 empresa de pintura predial,pt-BR,commercial,conversion,20,low,dfs-google-ads (RS 20104),BR 480; BC 10; CPC RS None; SERP verificada 2026-12-17,,/servicos/pintura-predial,medium
 alpinismo predial,pt-BR,navigational,consideration,20,medium,dfs-google-ads (RS 20104),BR 170; BC 10; CPC RS None; SERP verificada 2026-12-17,,/servicos/alpinismo-predial,high
 impermeabilização de laje porto alegre,pt-BR,commercial,conversion,20,,dfs-google-ads (RS 20104),BR 20; BC None; CPC RS 1.38,,/impermeabilizacao-predial-porto-alegre-rs,medium
 empresa de manutenção predial,pt-BR,commercial,conversion,20,,dfs-google-ads (RS 20104),BR 480; BC 10; CPC RS 2.2,,/servicos/manutencao-condominios,medium
 laudo de inspeção predial,pt-BR,informational,consideration,20,,dfs-google-ads (RS 20104),BR 260; BC 10; CPC RS 0.95,,,low
+telhado de galpão,pt-BR,,conversion,20,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/cobertura-de-pavilhao,medium
+facilities porto alegre,pt-BR,,conversion,20,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 1.35,,/servicos/manutencao-predial-empresas,medium
 pintura de prédio,pt-BR,informational,consideration,10,,dfs-google-ads (RS 20104),BR 210; BC 10; CPC RS None,,/servicos/pintura-predial,medium
 pintura de condomínio,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 30; BC 0; CPC RS None,,/servicos/pintura-predial,medium
 pintura predial preço,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,,low
@@ -63,16 +76,35 @@ inspeção predial porto alegre,pt-BR,navigational,conversion,10,,dfs-google-ads
 reforma de prédio,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 20; BC 0; CPC RS None,,,low
 reforma de condomínio,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 20; BC None; CPC RS 3.89,,,low
 empresa de reforma predial,pt-BR,commercial,conversion,10,,dfs-google-ads (RS 20104),BR 50; BC None; CPC RS 1.56,,/servicos/reformas-prediais-fachadas,medium
-reforma de galpão,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 70; BC None; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
+reforma de galpão,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 70; BC None; CPC RS None; SERP verificada 2026-12-17,,/servicos/reformas-construcoes-industriais,medium
 construção de galpão industrial,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 40; BC None; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
 reforma industrial,pt-BR,informational,consideration,10,,dfs-google-ads (RS 20104),BR 140; BC None; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
 reforma corporativa,pt-BR,informational,consideration,10,,dfs-google-ads (RS 20104),BR 50; BC None; CPC RS None,,/servicos/reformas-corporativas,medium
 retrofit predial,pt-BR,commercial,consideration,10,,dfs-google-ads (RS 20104),BR 40; BC 10; CPC RS None,,/servicos/reformas-prediais-fachadas,medium
 pintura de piso de garagem,pt-BR,transactional,consideration,10,,dfs-google-ads (RS 20104),BR 30; BC None; CPC RS None,,,low
 pintura epóxi piso industrial,pt-BR,transactional,consideration,10,,dfs-google-ads (RS 20104),BR 30; BC None; CPC RS 1.98,,,low
-piso industrial porto alegre,pt-BR,commercial,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None,,,low
+piso industrial porto alegre,pt-BR,commercial,conversion,10,,dfs-google-ads (RS 20104),BR 10; BC None; CPC RS None; SERP verificada 2026-12-17,,,low
 recuperação estrutural,pt-BR,informational,consideration,10,,dfs-google-ads (RS 20104),BR 260; BC 10; CPC RS None,,,low
 recuperação estrutural de concreto,pt-BR,commercial,consideration,10,,dfs-labs (BR 2076),BR 10; BC None; CPC RS None,,,low
+pintura de galpão,pt-BR,,conversion,10,low,dfs-google-ads (RS 20104),segmento empresa; CPC RS None; SERP verificada,,/servicos/pintura-de-galpao,high
+cobertura de galpão,pt-BR,,conversion,10,medium,dfs-google-ads (RS 20104),segmento empresa; CPC RS None; SERP verificada,,/blog/troca-de-cobertura-sem-parar-a-operacao,medium
+manutenção predial industrial,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/manutencao-predial-empresas,medium
+construtora industrial,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 0.3,,/servicos/reformas-construcoes-industriais,medium
+construtora de galpões,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 1.37,,/servicos/reformas-construcoes-industriais,medium
+construção de galpão,pt-BR,,consideration,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 0.98,,,low
+reforma de supermercado,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/reformas-corporativas,medium
+reforma comercial,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/reformas-corporativas,medium
+reforma de escritório,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/reformas-corporativas,medium
+obra corporativa,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 4.27,,/servicos/reformas-corporativas,medium
+retrofit industrial,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
+pintura de fachada comercial,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/pintura-de-galpao,medium
+impermeabilização industrial,pt-BR,,consideration,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,,low
+piso de concreto industrial,pt-BR,,consideration,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,,low
+manutenção predial empresas,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 1.23,,/servicos/manutencao-predial-empresas,high
+recuperação de piso industrial,pt-BR,,consideration,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,,low
+pintura de estrutura metálica,pt-BR,,conversion,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/pintura-de-galpao,medium
+construção de pavilhão,pt-BR,,consideration,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 0.9,,,low
+construção de pavilhão industrial,pt-BR,,consideration,10,,dfs-google-ads (RS 20104),segmento empresa; CPC RS 1.89,,,low
 pintura predial poa,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/pintura-predial-porto-alegre-rs,low
 pintura de prédio porto alegre,pt-BR,,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,/pintura-predial-porto-alegre-rs,low
 pintura predial balneário camboriú,pt-BR,,conversion,,low,dfs-labs (BR 2076),BR None; BC None; CPC RS None; SERP verificada 2026-12-17,,/pintura-predial-balneario-camboriu-sc,low
@@ -124,3 +156,27 @@ reforma de áreas comuns condomínio,pt-BR,,consideration,,,dfs-labs (BR 2076),B
 reforma de salão de festas condomínio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
 pintura de garagem condomínio,pt-BR,,consideration,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
 recuperação estrutural porto alegre,pt-BR,commercial,conversion,,,dfs-labs (BR 2076),BR None; BC None; CPC RS None,,,low
+pintura industrial porto alegre,pt-BR,,consideration,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,,low
+troca de telhado de galpão,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/cobertura-de-pavilhao,high
+reforma de telhado de galpão,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/cobertura-de-pavilhao,medium
+reforma de fábrica,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
+ampliação de galpão,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
+goteira em galpão,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/blog/goteira-no-pavilhao-telhas-ou-cobertura,medium
+manta para telhado de galpão,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/cobertura-de-pavilhao,medium
+galpão gravataí,pt-BR,,consideration,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,,low
+reforma galpão gravataí,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/reforma-de-pavilhao-gravatai-rs,medium
+reforma de galpão canoas,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/reforma-de-pavilhao-canoas-rs,medium
+reforma de galpão cachoeirinha,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/reforma-de-pavilhao-cachoeirinha-rs,medium
+piso industrial gravataí,pt-BR,,consideration,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,,low
+piso industrial canoas,pt-BR,,consideration,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,,low
+manutenção predial empresarial,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/manutencao-predial-empresas,medium
+manutenção predial corporativa,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/manutencao-predial-empresas,medium
+adequação de galpão,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/blog/adequacao-de-pavilhao-para-novo-inquilino,medium
+galpão para locação adequação,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/blog/adequacao-de-pavilhao-para-novo-inquilino,medium
+piso industrial trincado,pt-BR,,consideration,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,,low
+telhado de galpão vazando,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/blog/goteira-no-pavilhao-telhas-ou-cobertura,medium
+troca de telhas galpão,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/cobertura-de-pavilhao,medium
+pintura de fachada de empresa,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/pintura-de-galpao,medium
+reforma de pavilhão,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
+reforma de pavilhão industrial,pt-BR,,conversion,,,dfs-google-ads (RS 20104),segmento empresa; CPC RS None,,/servicos/reformas-construcoes-industriais,medium
+empresa de reforma de galpão gravataí,pt-BR,,conversion,,low,serp only,segmento empresa; sem volume medido; SERP verificada 2026-12-18,,/reforma-de-pavilhao-gravatai-rs,medium

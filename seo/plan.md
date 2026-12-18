@@ -6,6 +6,8 @@ Dec 17, 2026 · @Lereno
 
 Duas obras de R$ 70 mil ou mais por mês vindas de SEO é o **cenário forte**, alcançável entre o 9º e o 12º mês. A condição é a Art’s dominar quase todas as buscas do nicho em Porto Alegre: orgânico, mapa, IA e diretórios. O cenário provável é 1 obra por mês, e o conservador, 1 a cada 2 meses. A demanda é pequena, cerca de 1.900 buscas por mês no RS. A concorrência é fraca: empresas do mesmo porte, sem prova, com fotos de banco de imagens. Quem mostrar obra real primeiro fica com o mercado.
 
+A meta passa a ter **duas frentes de SEO**. A de condomínio tem a maior parte da busca e um ciclo de 2 a 8 meses. A de empresa tem pouca busca, mas decisor único, ciclo de semanas e o topo do Google sem nenhuma empresa do RS (ver Frente empresa). Uma divisão realista da meta é 1 obra por mês de cada frente, com a frente empresa reforçada pela prospecção ativa.
+
 *Chart: Duas obras por mês pedem 28% de todas as buscas do RS (Buscas: DataForSEO/Google Ads, RS, 17/12/2026 · demais etapas: hipóteses de trabalho)*
 
 Como o ciclo de condomínio leva de 2 a 8 meses, as primeiras obras fechadas com origem no SEO devem aparecer entre o 4º e o 6º mês. Antes disso, o indicador é o de vistorias de obra grande.
@@ -51,6 +53,8 @@ A Art’s é uma construtora técnica de Canoas que vende obra predial de porte 
 Só três tipos de obra passam de R$ 70 mil, e todos são de condomínio ou de empresa de porte: pintura predial de torre única (cerca de R$ 100 mil), conjunto de torres (R$ 300 a 500 mil) e condomínios grandes (até R$ 3 milhões, nunca fechado). Obra pequena de empresa fica em R$ 10 a 15 mil. Fonte: áudio do cliente.
 
 A meta de **2 obras de R$ 70 mil ou mais por mês** aponta, portanto, para quatro linhas: pintura predial e retrofit de fachada, recuperação de fachada (pastilha, fissura, reboco), impermeabilização de cobertura e subsolo em prédio, e obra industrial ou corporativa de porte (galpão, retrofit). Manutenção recorrente entra como porta de entrada, não como obra-alvo.
+
+A Art’s tem experiência em obra industrial (confirmado pelo Lereno em 18/12/2026). Pela área envolvida, obra em pavilhão passa de R$ 70 mil com facilidade, e por isso a frente empresa tem seção própria neste plano. Os casos industriais ainda precisam ser levantados com m², prazo e autorização.
 
 ### Quem compra e por que busca agora
 
@@ -272,6 +276,74 @@ O gancho do LTIP tem base legal: a Lei Complementar 806/2016 de Porto Alegre exi
 
 Cada post liga para a sua página-âncora no primeiro parágrafo, e a âncora liga de volta para os 2 ou 3 melhores posts. As páginas de serviço ligam para as de cidade (POA, Canoas, BC). As de cidade ligam para os casos daquela cidade.
 
+## Frente empresa: SEO para pavilhões e obras corporativas
+
+A frente empresa tem pouca busca e quase nenhum concorrente local, e a Art’s tem experiência em obra industrial. Ela entra no plano com páginas próprias, medidas por conversa com empresa, e não por tráfego. Em “reforma de galpão” e “pintura de galpão”, nenhuma empresa do RS está no top 10. Quem ocupa essas buscas são sites de Goiás e de São Paulo, vídeos do YouTube e fabricantes de telha. Fonte: DataForSEO, SERPs mobile de Porto Alegre e volumes do Google Ads no RS, consultados em 18/12/2026.
+
+### Por que fazer SEO mesmo com pouco volume
+
+- **Valor por lead.** Pela área envolvida, quase toda obra em pavilhão passa de R$ 70 mil: troca de cobertura, pintura, piso, fachada. Uma busca por mês que vira obra paga a página.
+- **Topo desocupado.** Uma página com obra real no RS tende a ranquear rápido. Hoje o comprador gaúcho só encontra empresas de outros estados.
+- **IA sem fonte local.** 6 das 8 buscas B2B verificadas já mostram visão geral de IA. As fontes citadas são vídeos e sites nacionais.
+- **Apoio à prospecção ativa.** Cada e-mail para um gestor de pavilhão leva a uma página de caso do mesmo tipo de obra. A página faz o papel da prova que o e-mail sozinho não carrega.
+
+### Vocabulário do RS
+
+No RS, o comprador escreve “pavilhão” tanto quanto “galpão”: “pavilhão industrial” tem 70 buscas por mês, e “pavilhão porto alegre”, 30. Os dois termos vão no title, no H1 e no texto de cada página.
+
+### O que a pesquisa mostrou
+
+| Consulta | RS /mês | Quem está no topo (POA) | Leitura |
+| --- | --: | --- | --- |
+| piso industrial | 110 | especialistas locais (Concrecor, MH Pisos, Mixpisos) | só se a Art’s executa piso; nicho de especialista |
+| pintura industrial | 90 | não verificada | provável mistura com pintura de máquinas e estruturas |
+| pavilhão industrial | 70 | imobiliárias e metalúrgicas | intenção mista (aluguel, venda, construção) |
+| empresa de manutenção industrial | 40 | não verificada | provável manutenção de máquinas |
+| telhado de galpão | 20 | não verificada | cauda longa de problema |
+| facilities porto alegre | 20 | não verificada | contrato de manutenção para empresas |
+| reforma de galpão | 10 | Nova Química, Geforte (GO), EMR, Tegral, YouTube | **sem empresa do RS; baixa dificuldade** |
+| pintura de galpão | 10 | Rocha Vilela, Otto Pinturas, FK, RP Mendes, YouTube | **sem empresa do RS; vídeo pesa na IA** |
+| cobertura de galpão | 10 | fabricantes de telha e estrutura | conteúdo, não página de venda |
+| empresa de reforma de galpão gravataí | sem volume medido | Instagram, CoteiBem, Inove, SPO | fraca; a Art’s entra fácil |
+| manutenção industrial | 260 | Senai, TOTVS, cursos | **descartar:** manutenção de máquinas e vagas |
+| construtora gravataí / novo hamburgo / são leopoldo | 260 a 320 | construtoras de casas e incorporadoras | **descartar:** intenção residencial |
+
+### Páginas
+
+| Caminho | Status | Consulta principal | Secundárias | Prova necessária |
+| --- | --- | --- | --- | --- |
+| /servicos/reformas-construcoes-industriais | melhorar | reforma de galpão | reforma de pavilhão, reforma de galpão industrial, ampliação de galpão | 2 obras industriais com m², prazo e operação mantida |
+| /servicos/cobertura-de-pavilhao | criar | troca de cobertura de galpão | telhado de galpão, telhado de galpão vazando, troca de telhas galpão | 1 obra de cobertura com área e tipo de telha |
+| /servicos/pintura-de-galpao | criar | pintura de galpão | pintura de estrutura metálica, pintura de fachada de empresa | 1 obra de pintura de pavilhão |
+| /servicos/manutencao-predial-empresas | criar | manutenção predial para empresas | facilities porto alegre, manutenção predial corporativa | escopo de contrato (sem dados de cliente) |
+| /servicos/piso-industrial | criar só se a Art’s executar piso | piso industrial porto alegre | recuperação de piso industrial, pintura epóxi piso industrial | obras de piso |
+| /servicos/reformas-corporativas | melhorar | reforma corporativa porto alegre | reforma comercial, reforma de escritório, reforma de loja | 1 obra corporativa |
+| /reforma-de-pavilhao-gravatai-rs, /reforma-de-pavilhao-cachoeirinha-rs, /reforma-de-pavilhao-canoas-rs, /reforma-de-pavilhao-nova-santa-rita-rs | criar, uma por cidade com obra real | reforma de galpão + cidade | pavilhão + cidade, obra industrial + cidade | ao menos 1 obra na cidade |
+
+As cidades seguem os polos de pavilhões da região: Gravataí tem mais de 800 mil m² de pavilhões em operação, obra ou licenciamento ([Correio do Estado](https://correiodoestado.com.br/mix/?p=32299)). Nos condomínios de galpões, Nova Santa Rita (264 mil m²) e Porto Alegre (255 mil m²) lideram ([Jornal do Comércio](https://www.jornaldocomercio.com/cadernos/jc-logistica/2025/02/1191069-condominios-de-galpoes-crescem-no-estado.html)). Cidade sem obra real não ganha página.
+
+### O que cada página de empresa precisa ter
+
+1. Resposta direta no topo: tipo de obra, faixa de prazo e como a operação continua durante a obra.
+2. Caso real com m², prazo, tipo de cliente (indústria, logística, varejo) e antes e depois.
+3. Plano de obra: turnos, isolamento de área, NR-35 e NR-18, ART e seguro.
+4. Formulário B2B com CNPJ, área em m², tipo de obra e prazo desejado, além de WhatsApp e agendamento de visita técnica.
+5. Perguntas frequentes: obra sem parar a operação, nota fiscal e medição por etapa, garantia.
+
+### Conteúdo da frente empresa
+
+| Item | Consulta-alvo | Formato | Liga para | Ângulo |
+| --- | --- | --- | --- | --- |
+| Troca de cobertura sem parar a operação | troca de cobertura de galpão | caso e guia | /servicos/cobertura-de-pavilhao | obra real da Art’s com cronograma por setor |
+| Quanto custa reformar um pavilhão por m² | valor do m² de galpão (pergunta frequente nas SERPs) | guia de custo | /servicos/reformas-construcoes-industriais | faixas de obras reais da Art’s |
+| Goteira no pavilhão: trocar telhas ou a cobertura inteira | telhado de galpão vazando | diagnóstico | /servicos/cobertura-de-pavilhao | critério técnico da Art’s |
+| Pintura de galpão e estrutura metálica: tinta, preparo e prazo | pintura de galpão | guia + vídeo | /servicos/pintura-de-galpao | vídeo da obra para a IA citar |
+| Adequação de pavilhão para novo inquilino: checklist | adequação de galpão | checklist | /servicos/reformas-construcoes-industriais | o que o locatário e a seguradora pedem |
+
+### Medição da frente empresa
+
+Os eventos são os mesmos, com `segment=empresa` em `cta_click`, `form_submit` e `deal_won`. A meta é contada em conversas com empresa qualificada (CNPJ, área acima de 500 m² ou obra de R$ 70 mil ou mais) e em obras fechadas. Os leads vindos da prospecção ativa que passaram por uma página de caso também são marcados, para mostrar quanto o SEO ajuda o outbound.
+
 ## AEO e GEO: ser a fonte que a IA cita
 
 Hoje a IA não cita nenhuma empresa local de Porto Alegre. Nas 6 buscas com visão geral de IA, as fontes são sites nacionais, perfis de Instagram e até sites de curso. Quem publicar primeiro fatos específicos e verificáveis sobre obra predial em POA passa a ser a resposta. A linha de base deste plano é zero citações da Art’s (DataForSEO, 17/12/2026).
@@ -444,6 +516,8 @@ As 5 primeiras destravam o mês 1. As outras podem vir ao longo do primeiro mês
 | 9 | Oferecem parcelamento ao condomínio? | sim, em até X vezes / não | argumento contra a Korb (36x) em BC |
 | 10 | Topa ser parceira-âncora no site de leads, sabendo que concorrentes também receberiam pedidos? | sim, com lugar garantido / só com exclusividade / não | o desenho do site de leads |
 | 11 | Faturamento anual aproximado? | até R$ 1 mi / 1 a 2 mi / mais de 2 mi | o tamanho da meta e do investimento |
+
+**Para a frente empresa:** quais obras em pavilhão e corporativas a Art’s fez nos últimos 3 anos, em que cidade, com quantos m² e quais clientes autorizam aparecer? A Art’s executa piso industrial e troca de cobertura com equipe própria ou terceirizada? A resposta define quais páginas de serviço e de cidade da frente empresa entram no ar.
 
 ## Fontes e método
 

@@ -11,3 +11,4 @@
 9. Oferecem parcelamento ao condomínio? → argumento contra 36x em BC
 10. Topa ser parceira-âncora do site de leads com concorrentes recebendo pedidos? (lugar garantido / só exclusividade / não)
 11. Faturamento anual aproximado? (até 1 mi / 1–2 mi / >2 mi)
+12. Quais obras em pavilhão e corporativas nos últimos 3 anos (cidade, m², prazo) e quais clientes autorizam aparecer? A Art's executa piso industrial e troca de cobertura com equipe própria? → páginas e cidades da frente empresa
