@@ -1,0 +1,2051 @@
+{
+  "schema_version": 1,
+  "site": "https://artsconstrutora.com.br",
+  "profile": "local",
+  "locales": [
+    "pt-BR"
+  ],
+  "updated": "2026-12-18",
+  "pages": [
+    {
+      "path": "/",
+      "locale": "pt-BR",
+      "type": "home",
+      "status": "live",
+      "redirect_to": null,
+      "purpose": "entrada de marca e Canoas",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "construtora canoas",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": null
+    },
+    {
+      "path": "/pintura-predial-porto-alegre-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "vender pintura predial a condomínios de POA",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "pintura predial porto alegre",
+      "secondary_queries": [
+        "empresa de pintura predial porto alegre",
+        "pintura de fachada porto alegre"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "3 obras em POA com antes e depois",
+        "faixa de preço aprovada",
+        "certificados IRATA"
+      ],
+      "beat_top_results": [
+        "faixa de preço",
+        "caso documentado",
+        "engenheiro nomeado com CREA"
+      ],
+      "meta_title": "Pintura Predial em Porto Alegre com ART e IRATA | Art's",
+      "meta_description": "Pintura de fachada de prédios e condomínios em Porto Alegre com engenheiro responsável, ART e equipe IRATA. Fale pelo WhatsApp e agende a vistoria.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/reforma-predial-porto-alegre-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "vender reforma e recuperação de fachada em POA",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "reforma predial porto alegre",
+      "secondary_queries": [
+        "reforma de fachada porto alegre",
+        "recuperação de fachada porto alegre",
+        "retrofit de fachada porto alegre"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "2 casos de fachada com patologia"
+      ],
+      "beat_top_results": [
+        "seção do LTIP à obra"
+      ],
+      "meta_title": "Reforma Predial e de Fachada em Porto Alegre | Art's",
+      "meta_description": "Reforma de fachada, troca de pastilhas, fissuras e recuperação predial em Porto Alegre, com ART e relatório semanal ao síndico. Peça a vistoria técnica.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/manutencao-predial-porto-alegre-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "contrato de manutenção como porta de entrada",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "manutenção predial porto alegre",
+      "secondary_queries": [
+        "empresa de manutenção predial porto alegre",
+        "manutenção de condomínios porto alegre"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "modelo de plano anual"
+      ],
+      "beat_top_results": [
+        "plano NBR 5674 empacotado"
+      ],
+      "meta_title": "Manutenção Predial em Porto Alegre (NBR 5674) | Art's",
+      "meta_description": "Plano de manutenção predial para condomínios de Porto Alegre conforme a NBR 5674, com engenheiro responsável. Converse com a Art's pelo WhatsApp.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/impermeabilizacao-predial-porto-alegre-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "vender impermeabilização predial em POA",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "impermeabilização porto alegre",
+      "secondary_queries": [
+        "empresa de impermeabilização porto alegre",
+        "impermeabilização de laje porto alegre"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "termo de garantia de 5 anos",
+        "laudo de estanqueidade",
+        "2 obras"
+      ],
+      "beat_top_results": [
+        "garantia por escrito",
+        "processo de teste explicado"
+      ],
+      "meta_title": "Impermeabilização Predial em Porto Alegre | Art's",
+      "meta_description": "Impermeabilização de cobertura, laje, garagem e reservatório de prédios em Porto Alegre, com teste de estanqueidade e ART. Agende a vistoria.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/pintura-predial-balneario-camboriu-sc",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "praça SC, só com obra real em SC",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "pintura predial balneário camboriú",
+      "secondary_queries": [
+        "reforma de fachada balneário camboriú",
+        "alpinismo predial balneário camboriú"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "obra executada em SC"
+      ],
+      "beat_top_results": [
+        "prova real contra fotos de banco"
+      ],
+      "meta_title": "Pintura e Fachada em Balneário Camboriú | Art's",
+      "meta_description": "Pintura e recuperação de fachadas de edifícios em Balneário Camboriú com alpinismo IRATA, engenheiro responsável e ART. Fale com a Art's.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/pintura-predial-canoas-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "live",
+      "redirect_to": null,
+      "purpose": "defender 1º lugar em Canoas",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "pintura predial canoas",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "obra em Canoas"
+      ],
+      "beat_top_results": [
+        "entrar no mapa"
+      ],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/reforma-predial-canoas-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "live",
+      "redirect_to": null,
+      "purpose": "Canoas",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "reforma predial canoas",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/manutencao-predial-canoas-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "live",
+      "redirect_to": null,
+      "purpose": "Canoas",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "manutenção predial canoas",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/servicos/alpinismo-predial",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "alpinismo para condomínio",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "alpinismo predial",
+      "secondary_queries": [
+        "empresa de alpinismo predial",
+        "pintura predial com alpinismo"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "certificados IRATA"
+      ],
+      "beat_top_results": [
+        "única página local de alpinismo para condomínio"
+      ],
+      "meta_title": "Alpinismo Predial com Equipe IRATA | Art's Construtora",
+      "meta_description": "Pintura, recuperação e limpeza de fachadas por acesso por corda, com equipe IRATA, seguro de RC e ART. Atendemos o RS e o litoral de SC.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/servicos/pintura-predial",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "improve",
+      "redirect_to": null,
+      "purpose": "pintura predial genérica",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "pintura predial",
+      "secondary_queries": [
+        "empresa de pintura predial",
+        "pintura de prédio",
+        "pintura de fachada"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [
+        "title com região",
+        "links para cidades"
+      ],
+      "meta_title": "Pintura Predial no RS e em SC | Art's Construtora",
+      "meta_description": "Pintura predial com sistema elastomérico, preparo de fachada, equipe IRATA e ART. Atendemos Grande Porto Alegre, Serra, Litoral Norte e SC.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/servicos/reformas-prediais-fachadas",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "improve",
+      "redirect_to": null,
+      "purpose": "fachada genérica",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "reforma de fachada",
+      "secondary_queries": [
+        "reforma predial",
+        "retrofit de fachada",
+        "limpeza de fachada"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [
+        "title com região"
+      ],
+      "meta_title": "Reforma de Fachada e Reforma Predial | Art's Construtora",
+      "meta_description": "Recuperação de fachadas, troca de pastilhas, tratamento de fissuras e retrofit predial com ART, no RS e em SC. Agende uma vistoria técnica.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/servicos/impermeabilizacao",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "improve",
+      "redirect_to": null,
+      "purpose": "impermeabilização genérica",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "empresa de impermeabilização",
+      "secondary_queries": [
+        "impermeabilização de cobertura",
+        "impermeabilização de prédio",
+        "impermeabilização de laje"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [
+        "title com região"
+      ],
+      "meta_title": "Empresa de Impermeabilização Predial | Art's Construtora",
+      "meta_description": "Impermeabilização de lajes, coberturas, garagens e reservatórios de prédios e empresas, com teste de estanqueidade e ART. RS e SC.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/servicos/manutencao-condominios",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "improve",
+      "redirect_to": null,
+      "purpose": "manutenção genérica",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "empresa de manutenção predial",
+      "secondary_queries": [
+        "manutenção predial",
+        "manutenção predial preventiva",
+        "plano de manutenção predial"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [
+        "title diz manutenção predial"
+      ],
+      "meta_title": "Manutenção Predial para Condomínios | Art's Construtora",
+      "meta_description": "Contratos de manutenção predial preventiva e corretiva para condomínios, conforme a NBR 5674, com engenheiro responsável. RS e SC.",
+      "segment": "condominio"
+    },
+    {
+      "path": "/servicos/alpinismo-industrial",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "live",
+      "redirect_to": null,
+      "purpose": "alpinismo industrial",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "alpinismo industrial",
+      "secondary_queries": [
+        "empresa de alpinismo industrial"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "empresa"
+    },
+    {
+      "path": "/servicos/reformas-construcoes-industriais",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "improve",
+      "redirect_to": null,
+      "purpose": "obra industrial",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "reforma de galpão",
+      "secondary_queries": [
+        "reforma de pavilhão",
+        "reforma de galpão industrial",
+        "ampliação de galpão",
+        "retrofit industrial"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "2 obras industriais com m², prazo e operação mantida"
+      ],
+      "beat_top_results": [
+        "única empresa do RS no topo",
+        "caso real com m² e prazo",
+        "termo pavilhão no title e no texto"
+      ],
+      "meta_title": "Reforma de Galpão e Pavilhão Industrial no RS | Art's",
+      "meta_description": "Reforma e ampliação de galpões e pavilhões, retrofit industrial e adequações sem parar a operação, com ART e gestão de obra. Grande Porto Alegre.",
+      "segment": "empresa"
+    },
+    {
+      "path": "/servicos/reformas-corporativas",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "improve",
+      "redirect_to": null,
+      "purpose": "corporativo",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "reforma corporativa porto alegre",
+      "secondary_queries": [
+        "reforma comercial",
+        "reforma de escritório",
+        "reforma de loja"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "1 obra corporativa"
+      ],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "empresa"
+    },
+    {
+      "path": "/empresa",
+      "locale": "pt-BR",
+      "type": "about",
+      "status": "improve",
+      "redirect_to": null,
+      "purpose": "engenheiro, CREA, IRATA, RC, CNPJ",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "art's construtora sobre",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "documentos de credenciais"
+      ],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": null
+    },
+    {
+      "path": "/projetos",
+      "locale": "pt-BR",
+      "type": "proof",
+      "status": "improve",
+      "redirect_to": null,
+      "purpose": "índice de casos",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "obras art's construtora",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "lista de obras autorizadas"
+      ],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": null
+    },
+    {
+      "path": "/blog/quanto-custa-pintar-um-predio-porto-alegre",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "guia de custo",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "quanto custa pintar um prédio",
+      "secondary_queries": [
+        "quanto custa pintura predial"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "faixas aprovadas"
+      ],
+      "beat_top_results": [
+        "faixas de obras reais locais"
+      ],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/blog/ltip-porto-alegre-do-laudo-a-obra",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "LTIP para obra",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "ltip porto alegre",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [
+        "elo laudo-obra"
+      ],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/blog/aprovar-obra-de-fachada-em-assembleia",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "assembleia",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "aprovar obra de fachada em assembleia",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/blog/nbr-5674-manutencao-predial",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "improve",
+      "redirect_to": null,
+      "purpose": "norma",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "nbr 5674",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [
+        "modelo de plano anual"
+      ],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/blog/fachada-com-pastilha-caindo",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "diagnóstico",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "fachada com pastilha caindo",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/blog/manta-ou-membrana-cobertura",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "comparação",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "impermeabilização de cobertura de prédio",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/blog/troca-de-cobertura-sem-parar-a-operacao",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "caso de cobertura",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "troca de cobertura sem parar a operação",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "empresa"
+    },
+    {
+      "path": "/blog/balancim-ou-alpinismo",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "comparação",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "balancim ou alpinismo",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "condominio"
+    },
+    {
+      "path": "/servicos/cobertura-de-pavilhao",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "troca e reforma de cobertura de galpão e pavilhão",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "troca de cobertura de galpão",
+      "secondary_queries": [
+        "telhado de galpão",
+        "telhado de galpão vazando",
+        "troca de telhas galpão"
+      ],
+      "cta_primary": "form",
+      "proof_needed": [
+        "1 obra de cobertura com área e tipo de telha"
+      ],
+      "beat_top_results": [
+        "sem empresa do RS no topo",
+        "caso com cronograma por setor"
+      ],
+      "meta_title": "Troca de Cobertura de Galpão e Pavilhão | Art's",
+      "meta_description": "Troca e reforma de cobertura e telhado de galpões e pavilhões no RS, por setores e sem parar a operação, com ART, NR-35 e seguro. Agende a visita.",
+      "segment": "empresa"
+    },
+    {
+      "path": "/servicos/pintura-de-galpao",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "pintura de galpão, estrutura metálica e fachada de empresa",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "pintura de galpão",
+      "secondary_queries": [
+        "pintura de estrutura metálica",
+        "pintura de fachada de empresa"
+      ],
+      "cta_primary": "form",
+      "proof_needed": [
+        "1 obra de pintura de pavilhão"
+      ],
+      "beat_top_results": [
+        "sem empresa do RS no topo",
+        "vídeo da obra para a IA"
+      ],
+      "meta_title": "Pintura de Galpão e Estrutura Metálica no RS | Art's",
+      "meta_description": "Pintura de galpões, pavilhões, estruturas metálicas e fachadas de empresas na Grande Porto Alegre, com plano por turnos e ART. Peça a visita técnica.",
+      "segment": "empresa"
+    },
+    {
+      "path": "/servicos/manutencao-predial-empresas",
+      "locale": "pt-BR",
+      "type": "service",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "contrato de manutenção predial para empresas",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "manutenção predial para empresas",
+      "secondary_queries": [
+        "facilities porto alegre",
+        "manutenção predial corporativa"
+      ],
+      "cta_primary": "form",
+      "proof_needed": [
+        "escopo de contrato"
+      ],
+      "beat_top_results": [
+        "oferta de contrato que nenhum concorrente local empacota"
+      ],
+      "meta_title": "Manutenção Predial para Empresas em POA | Art's",
+      "meta_description": "Contrato de manutenção predial para indústrias, lojas e escritórios na Grande Porto Alegre: cobertura, fachada, pintura e reparos, com ART.",
+      "segment": "empresa"
+    },
+    {
+      "path": "/reforma-de-pavilhao-gravatai-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "polo de pavilhões; só com obra real na cidade",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "reforma de galpão gravataí",
+      "secondary_queries": [
+        "empresa de reforma de galpão gravataí",
+        "pavilhão gravataí"
+      ],
+      "cta_primary": "form",
+      "proof_needed": [
+        "1 obra em Gravataí"
+      ],
+      "beat_top_results": [
+        "SERP fraca: Instagram, CoteiBem, empresas pequenas"
+      ],
+      "meta_title": "Reforma de Galpão e Pavilhão em Gravataí | Art's",
+      "meta_description": "Reforma, cobertura, pintura e adequação de galpões e pavilhões em Gravataí, sem parar a operação, com engenheiro responsável e ART.",
+      "segment": "empresa"
+    },
+    {
+      "path": "/reforma-de-pavilhao-cachoeirinha-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "polo de pavilhões; só com obra real na cidade",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "reforma de galpão cachoeirinha",
+      "secondary_queries": [],
+      "cta_primary": "form",
+      "proof_needed": [
+        "1 obra em Cachoeirinha"
+      ],
+      "beat_top_results": [],
+      "meta_title": "Reforma de Galpão e Pavilhão em Cachoeirinha | Art's",
+      "meta_description": "Reforma, cobertura, pintura e adequação de galpões e pavilhões em Cachoeirinha, sem parar a operação, com engenheiro responsável e ART.",
+      "segment": "empresa"
+    },
+    {
+      "path": "/reforma-de-pavilhao-canoas-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "polo de pavilhões; só com obra real na cidade",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "reforma de galpão canoas",
+      "secondary_queries": [],
+      "cta_primary": "form",
+      "proof_needed": [
+        "1 obra industrial em Canoas"
+      ],
+      "beat_top_results": [],
+      "meta_title": "Reforma de Galpão e Pavilhão em Canoas | Art's",
+      "meta_description": "Reforma, cobertura, pintura e adequação de galpões e pavilhões em Canoas, sem parar a operação, com engenheiro responsável e ART.",
+      "segment": "empresa"
+    },
+    {
+      "path": "/reforma-de-pavilhao-nova-santa-rita-rs",
+      "locale": "pt-BR",
+      "type": "location",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "polo de condomínios de galpões; só com obra real na cidade",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "contact_form",
+        "footer"
+      ],
+      "main_query": "reforma de pavilhão nova santa rita",
+      "secondary_queries": [],
+      "cta_primary": "form",
+      "proof_needed": [
+        "1 obra em Nova Santa Rita"
+      ],
+      "beat_top_results": [],
+      "meta_title": "Reforma de Pavilhão em Nova Santa Rita | Art's",
+      "meta_description": "Reforma, cobertura, pintura e adequação de galpões e pavilhões em Nova Santa Rita, sem parar a operação, com engenheiro responsável e ART.",
+      "segment": "empresa"
+    },
+    {
+      "path": "/blog/quanto-custa-reformar-um-pavilhao",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "guia de custo B2B",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "quanto custa reformar um galpão por m²",
+      "secondary_queries": [
+        "valor do m² de galpão"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [
+        "faixas de obras reais"
+      ],
+      "beat_top_results": [
+        "faixas reais do RS"
+      ],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "empresa"
+    },
+    {
+      "path": "/blog/goteira-no-pavilhao-telhas-ou-cobertura",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "diagnóstico B2B",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "telhado de galpão vazando",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [
+        "critério técnico da Art's"
+      ],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "empresa"
+    },
+    {
+      "path": "/blog/pintura-de-galpao-e-estrutura-metalica",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "guia B2B + vídeo",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "como pintar galpão e estrutura metálica",
+      "secondary_queries": [],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [
+        "vídeo de obra"
+      ],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "empresa"
+    },
+    {
+      "path": "/blog/adequacao-de-pavilhao-para-novo-inquilino",
+      "locale": "pt-BR",
+      "type": "post",
+      "status": "create",
+      "redirect_to": null,
+      "purpose": "checklist B2B",
+      "sections": [
+        "nav",
+        "hero",
+        "service_detail",
+        "cta_band",
+        "footer"
+      ],
+      "main_query": "adequação de galpão",
+      "secondary_queries": [
+        "galpão para locação adequação"
+      ],
+      "cta_primary": "whatsapp",
+      "proof_needed": [],
+      "beat_top_results": [
+        "o que locatário e seguradora pedem"
+      ],
+      "meta_title": null,
+      "meta_description": null,
+      "segment": "empresa"
+    }
+  ],
+  "pillars": [
+    {
+      "name": "Pintura e fachada",
+      "anchor_path": "/pintura-predial-porto-alegre-rs"
+    },
+    {
+      "name": "Recuperação e LTIP",
+      "anchor_path": "/reforma-predial-porto-alegre-rs"
+    },
+    {
+      "name": "Impermeabilização",
+      "anchor_path": "/impermeabilizacao-predial-porto-alegre-rs"
+    },
+    {
+      "name": "Manutenção e norma",
+      "anchor_path": "/manutencao-predial-porto-alegre-rs"
+    },
+    {
+      "name": "Obra industrial",
+      "anchor_path": "/servicos/reformas-construcoes-industriais"
+    },
+    {
+      "name": "Cobertura de pavilhão",
+      "anchor_path": "/servicos/cobertura-de-pavilhao"
+    },
+    {
+      "name": "Pintura de galpão",
+      "anchor_path": "/servicos/pintura-de-galpao"
+    }
+  ],
+  "clusters": [
+    {
+      "pillar": "Pintura e fachada",
+      "topics": [
+        "quanto custa pintar um prédio em POA",
+        "como aprovar em assembleia",
+        "balancim ou alpinismo"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "pillar": "Recuperação e LTIP",
+      "topics": [
+        "LTIP com recomendações",
+        "pastilha caindo"
+      ],
+      "intent": "informational"
+    },
+    {
+      "pillar": "Impermeabilização",
+      "topics": [
+        "manta ou membrana"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "pillar": "Manutenção e norma",
+      "topics": [
+        "NBR 5674 na prática"
+      ],
+      "intent": "informational"
+    },
+    {
+      "pillar": "Obra industrial",
+      "topics": [
+        "quanto custa reformar um pavilhão",
+        "adequação de pavilhão para novo inquilino"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "pillar": "Cobertura de pavilhão",
+      "topics": [
+        "troca de cobertura sem parar a operação",
+        "goteira: telhas ou cobertura inteira"
+      ],
+      "intent": "commercial"
+    },
+    {
+      "pillar": "Pintura de galpão",
+      "topics": [
+        "tinta, preparo e prazo para galpão e estrutura metálica"
+      ],
+      "intent": "informational"
+    }
+  ],
+  "roadmap": [
+    {
+      "title": "Quanto custa pintar um prédio em Porto Alegre",
+      "query": "quanto custa pintar um prédio",
+      "format": "cost guide",
+      "cluster": "Pintura e fachada",
+      "links_to": "/pintura-predial-porto-alegre-rs",
+      "angle": "faixas de obras reais da Art's",
+      "priority": "high",
+      "month": 2,
+      "status": "planned"
+    },
+    {
+      "title": "LTIP com recomendações: do laudo à obra",
+      "query": "ltip porto alegre",
+      "format": "guide",
+      "cluster": "Recuperação e LTIP",
+      "links_to": "/reforma-predial-porto-alegre-rs",
+      "angle": "elo laudo-obra",
+      "priority": "high",
+      "month": 2,
+      "status": "planned"
+    },
+    {
+      "title": "Como aprovar a obra de fachada em assembleia",
+      "query": "aprovar obra de fachada em assembleia",
+      "format": "guide",
+      "cluster": "Pintura e fachada",
+      "links_to": "/pintura-predial-porto-alegre-rs",
+      "angle": "processo de proposta ao conselho",
+      "priority": "high",
+      "month": 2,
+      "status": "planned"
+    },
+    {
+      "title": "Fachada com pastilha caindo",
+      "query": "fachada com pastilha caindo",
+      "format": "guide",
+      "cluster": "Recuperação e LTIP",
+      "links_to": "/reforma-predial-porto-alegre-rs",
+      "angle": "casos reais",
+      "priority": "medium",
+      "month": 3,
+      "status": "planned"
+    },
+    {
+      "title": "Manta ou membrana na cobertura",
+      "query": "impermeabilização de cobertura",
+      "format": "comparison",
+      "cluster": "Impermeabilização",
+      "links_to": "/impermeabilizacao-predial-porto-alegre-rs",
+      "angle": "critério da Art's",
+      "priority": "medium",
+      "month": 3,
+      "status": "planned"
+    },
+    {
+      "title": "NBR 5674 na prática",
+      "query": "nbr 5674",
+      "format": "checklist",
+      "cluster": "Manutenção e norma",
+      "links_to": "/manutencao-predial-porto-alegre-rs",
+      "angle": "modelo de plano anual",
+      "priority": "medium",
+      "month": 3,
+      "status": "planned"
+    },
+    {
+      "title": "Troca de cobertura sem parar a operação",
+      "query": "troca de cobertura de galpão",
+      "format": "case study",
+      "cluster": "Cobertura de pavilhão",
+      "links_to": "/servicos/cobertura-de-pavilhao",
+      "angle": "obra real com cronograma por setor",
+      "priority": "high",
+      "month": 2,
+      "status": "planned"
+    },
+    {
+      "title": "Quanto custa reformar um pavilhão por m²",
+      "query": "valor do m² de galpão",
+      "format": "cost guide",
+      "cluster": "Obra industrial",
+      "links_to": "/servicos/reformas-construcoes-industriais",
+      "angle": "faixas de obras reais da Art's",
+      "priority": "high",
+      "month": 2,
+      "status": "planned"
+    },
+    {
+      "title": "Goteira no pavilhão: trocar telhas ou a cobertura inteira",
+      "query": "telhado de galpão vazando",
+      "format": "guide",
+      "cluster": "Cobertura de pavilhão",
+      "links_to": "/servicos/cobertura-de-pavilhao",
+      "angle": "critério técnico da Art's",
+      "priority": "medium",
+      "month": 3,
+      "status": "planned"
+    },
+    {
+      "title": "Pintura de galpão e estrutura metálica: tinta, preparo e prazo",
+      "query": "pintura de galpão",
+      "format": "guide",
+      "cluster": "Pintura de galpão",
+      "links_to": "/servicos/pintura-de-galpao",
+      "angle": "vídeo de obra para a IA citar",
+      "priority": "medium",
+      "month": 3,
+      "status": "planned"
+    },
+    {
+      "title": "Adequação de pavilhão para novo inquilino: checklist",
+      "query": "adequação de galpão",
+      "format": "checklist",
+      "cluster": "Obra industrial",
+      "links_to": "/servicos/reformas-construcoes-industriais",
+      "angle": "o que locatário e seguradora pedem",
+      "priority": "medium",
+      "month": 3,
+      "status": "planned"
+    },
+    {
+      "title": "Balancim ou alpinismo",
+      "query": "pintura predial com alpinismo",
+      "format": "comparison",
+      "cluster": "Pintura e fachada",
+      "links_to": "/servicos/alpinismo-predial",
+      "angle": "custo, prazo, garagem",
+      "priority": "low",
+      "month": 3,
+      "status": "planned"
+    }
+  ],
+  "aeo_geo": [
+    {
+      "action": "Resposta direta com números no topo de cada página",
+      "rationale": "IA cita parágrafos autônomos"
+    },
+    {
+      "action": "NAP e entidade consistentes em Google, Bing, Apple, Ohub, CoteiBem",
+      "rationale": "corroboração"
+    },
+    {
+      "action": "Person do engenheiro com CREA",
+      "rationale": "expertise"
+    },
+    {
+      "action": "Rotina de avaliações pós-obra",
+      "rationale": "mapa e IA"
+    },
+    {
+      "action": "Liberar bots de busca de IA no Cloudflare; IndexNow; Bing Webmaster",
+      "rationale": "acesso"
+    },
+    {
+      "action": "Verificação mensal de 15 perguntas em 4 IAs",
+      "rationale": "linha de base zero"
+    }
+  ],
+  "competitors": [
+    {
+      "domain": "ohub.com.br",
+      "name": "Ohub",
+      "type": "marketplace",
+      "queries_present": 12,
+      "best_position": 1,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "atuareeng.com.br",
+      "name": "Atuare",
+      "type": "local_business",
+      "queries_present": 5,
+      "best_position": 3,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "reformasportoalegre.com.br",
+      "name": "Porto Alegre Reformas",
+      "type": "local_business",
+      "queries_present": 5,
+      "best_position": 2,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "coteibem.sindiconet.com.br",
+      "name": "CoteiBem",
+      "type": "marketplace",
+      "queries_present": 5,
+      "best_position": 2,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "hpreformas.com.br",
+      "name": "H.P. Reformas",
+      "type": "local_business",
+      "queries_present": 3,
+      "best_position": 2,
+      "in_local_pack": true,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "rspinturas.com.br",
+      "name": "RS Pinturas",
+      "type": "local_business",
+      "queries_present": 3,
+      "best_position": 1,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "edificare.com.br",
+      "name": "Edificare",
+      "type": "local_business",
+      "queries_present": 2,
+      "best_position": 1,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "conceptrs.com.br",
+      "name": "Concept",
+      "type": "local_business",
+      "queries_present": 2,
+      "best_position": 6,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "condotexpinturas.com.br",
+      "name": "Condotex",
+      "type": "local_business",
+      "queries_present": 2,
+      "best_position": 1,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "korbreformas.com.br",
+      "name": "Korb",
+      "type": "local_business",
+      "queries_present": 1,
+      "best_position": 1,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    },
+    {
+      "domain": "grupodienstmann.com.br",
+      "name": "Grupo Dienstmann",
+      "type": "local_business",
+      "queries_present": 1,
+      "best_position": 1,
+      "in_local_pack": false,
+      "cited_in_ai_overview": false,
+      "strengths": "ver competitors no plan.md",
+      "gap": "ver plan.md"
+    }
+  ],
+  "serp_checks": [
+    {
+      "query": "pintura predial porto alegre",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": false
+    },
+    {
+      "query": "empresa de pintura predial",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "reforma de fachada porto alegre",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "reforma predial porto alegre",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": true
+    },
+    {
+      "query": "manutenção predial porto alegre",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "impermeabilização porto alegre",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "alpinismo predial",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": true
+    },
+    {
+      "query": "quanto custa pintar um prédio",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": false
+    },
+    {
+      "query": "pintura predial canoas",
+      "location": "Canoas",
+      "date": "2026-12-17",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": 1,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "construtora canoas",
+      "location": "Canoas",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "construtora porto alegre",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "high",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "laudo de inspeção predial porto alegre",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": false
+    },
+    {
+      "query": "reforma de galpão industrial",
+      "location": "Porto Alegre",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": true
+    },
+    {
+      "query": "pintura predial balneário camboriú",
+      "location": "Balneário Camboriú",
+      "date": "2026-12-17",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "reforma de fachada balneário camboriú",
+      "location": "Balneário Camboriú",
+      "date": "2026-12-17",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "impermeabilização balneário camboriú",
+      "location": "Balneário Camboriú",
+      "date": "2026-12-17",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "manutenção predial balneário camboriú",
+      "location": "Balneário Camboriú",
+      "date": "2026-12-17",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "alpinismo predial balneário camboriú",
+      "location": "Balneário Camboriú",
+      "date": "2026-12-17",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": false
+    },
+    {
+      "query": "reforma de galpão",
+      "location": "Porto Alegre",
+      "date": "2026-12-18",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": false
+    },
+    {
+      "query": "pintura de galpão",
+      "location": "Porto Alegre",
+      "date": "2026-12-18",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": false
+    },
+    {
+      "query": "cobertura de galpão",
+      "location": "Porto Alegre",
+      "date": "2026-12-18",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": false
+    },
+    {
+      "query": "piso industrial porto alegre",
+      "location": "Porto Alegre",
+      "date": "2026-12-18",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": false,
+      "local_pack": true
+    },
+    {
+      "query": "manutenção industrial",
+      "location": "Porto Alegre",
+      "date": "2026-12-18",
+      "difficulty": "high",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": true
+    },
+    {
+      "query": "empresa de reforma de galpão gravataí",
+      "location": "Porto Alegre",
+      "date": "2026-12-18",
+      "difficulty": "low",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": true
+    },
+    {
+      "query": "pavilhão industrial",
+      "location": "Porto Alegre",
+      "date": "2026-12-18",
+      "difficulty": "medium",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": false
+    },
+    {
+      "query": "construtora gravataí",
+      "location": "Porto Alegre",
+      "date": "2026-12-18",
+      "difficulty": "high",
+      "why": "ver tabela SERP por consulta em plan.md",
+      "client_position": null,
+      "ai_overview": true,
+      "local_pack": true
+    }
+  ],
+  "events": [
+    {
+      "path": "/pintura-predial-porto-alegre-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/pintura-predial-porto-alegre-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/reforma-predial-porto-alegre-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/reforma-predial-porto-alegre-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/manutencao-predial-porto-alegre-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/manutencao-predial-porto-alegre-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/impermeabilizacao-predial-porto-alegre-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/impermeabilizacao-predial-porto-alegre-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/pintura-predial-balneario-camboriu-sc",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/pintura-predial-balneario-camboriu-sc",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/pintura-predial-canoas-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/pintura-predial-canoas-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/reforma-predial-canoas-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/reforma-predial-canoas-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/manutencao-predial-canoas-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/manutencao-predial-canoas-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/alpinismo-predial",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/alpinismo-predial",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/pintura-predial",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/pintura-predial",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/reformas-prediais-fachadas",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/reformas-prediais-fachadas",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/impermeabilizacao",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/impermeabilizacao",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/manutencao-condominios",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/manutencao-condominios",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/alpinismo-industrial",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/alpinismo-industrial",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/reformas-construcoes-industriais",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/reformas-construcoes-industriais",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/reformas-corporativas",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/reformas-corporativas",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/cobertura-de-pavilhao",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/cobertura-de-pavilhao",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/pintura-de-galpao",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/pintura-de-galpao",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/servicos/manutencao-predial-empresas",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/servicos/manutencao-predial-empresas",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/reforma-de-pavilhao-gravatai-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/reforma-de-pavilhao-gravatai-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/reforma-de-pavilhao-cachoeirinha-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/reforma-de-pavilhao-cachoeirinha-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/reforma-de-pavilhao-canoas-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/reforma-de-pavilhao-canoas-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    },
+    {
+      "path": "/reforma-de-pavilhao-nova-santa-rita-rs",
+      "event": "cta_click",
+      "channel": "whatsapp",
+      "funnel_stage": "conversion",
+      "source_section": "hero"
+    },
+    {
+      "path": "/reforma-de-pavilhao-nova-santa-rita-rs",
+      "event": "form_submit",
+      "channel": "form",
+      "funnel_stage": "conversion",
+      "source_section": "contact_form"
+    }
+  ],
+  "baseline": {
+    "url": "https://artsconstrutora.com.br/",
+    "mobile": null,
+    "desktop": null
+  },
+  "gaps": [
+    "lista de obras de R$ 70 mil+ com autorização e fotos",
+    "faixa de preço publicável",
+    "certificados IRATA, apólice de RC, termo de garantia",
+    "origem dos 3 depoimentos da home",
+    "capacidade de obras simultâneas",
+    "obra executada em SC",
+    "LTIP e reforço estrutural como serviço",
+    "taxa de fechamento",
+    "parcelamento",
+    "faturamento anual",
+    "PageSpeed não medido (rede bloqueada)",
+    "Search Console e PostHog não consultados",
+    "avaliações do Google e conversas reais de clientes",
+    "lista de obras industriais e corporativas com cidade, m², prazo e autorização",
+    "se a Art's executa piso industrial e troca de cobertura com equipe própria"
+  ]
+}
